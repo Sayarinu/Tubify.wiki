@@ -1,12 +1,12 @@
 **[Home](Home)**
 
 **Using Tubify**
-- [Installing Tubify](Installing-Tubify)
-- [Updates and Channels](Updates-and-Channels)
+1. [Install](Install)
+2. [Sign In](Sign-In)
+3. [Updates](Updates)
+4. [Troubleshooting](Troubleshooting)
 
-**Contributing**
-- [Building from Source](Building-from-Source)
-
-**Maintaining**
-- [Releases and Versions](Releases-and-Versions)
-- [Signing Keys and Security](Signing-Keys-and-Security)
+**Developers**
+- [Build from Source](Build-from-Source)
+- [Releases](Releases)
+- [Signing Keys](Signing-Keys)

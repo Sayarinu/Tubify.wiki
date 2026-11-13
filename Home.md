@@ -1,21 +1,19 @@
-Welcome to the Tubify guide. Tubify is a desktop app for YouTube Music on Windows, macOS and Linux.
+**Tubify** is a desktop app for YouTube Music on Windows, macOS and Linux.
 
-The [README](https://github.com/Sayarinu/Tubify#readme) lists what Tubify can do. This guide covers everything else.
+## Get started
 
-## For everyone
+| Step | Page |
+|---|---|
+| 1. Download and install | **[Install](Install)** |
+| 2. Connect your account | **[Sign In](Sign-In)** |
+| 3. Stay up to date | **[Updates](Updates)** |
 
-- **[Installing Tubify](Installing-Tubify)**: download, first launch and signing in, for each system.
-- **[Updates and Channels](Updates-and-Channels)**: how updates work, and how to try new features early.
+Something wrong? See **[Troubleshooting](Troubleshooting)**.
 
-## For contributors
+## For developers
 
-- **[Building from Source](Building-from-Source)**: run Tubify from the code, run the tests and build installers.
-
-## For maintainers
-
-- **[Releases and Versions](Releases-and-Versions)**: how a merged change becomes a release.
-- **[Signing Keys and Security](Signing-Keys-and-Security)**: how releases are signed, and what to do if a key leaks.
-
-## Getting help
-
-In Tubify, **Settings → Troubleshooting** saves a diagnostics report that leaves out private details. Attach it when you [open an issue](https://github.com/Sayarinu/Tubify/issues).
+| Page | For |
+|---|---|
+| **[Build from Source](Build-from-Source)** | Running and building Tubify yourself |
+| **[Releases](Releases)** | How changes are merged and published |
+| **[Signing Keys](Signing-Keys)** | How releases are signed, and what to do if a key leaks |
